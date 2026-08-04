@@ -213,7 +213,7 @@
                 description: 'Abundant Life biodiversity project 10'
             },
             'common-flora-abundant-life': {
-                name: 'Common Flora Abundant Life',
+                name: 'Common Flora Biodiversity Toolkit',
                 description: 'Common flora biodiversity tracking for Abundant Life'
             },
             'pollenize-cornish-essential-oils': {
