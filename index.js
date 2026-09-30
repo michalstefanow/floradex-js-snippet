@@ -180,6 +180,10 @@
                 name: 'Yelland Farm Biodiversity Toolkit',
                 description: 'Yelland Farm Biodiversity Toolkit'
             },
+            'yelland-cross-farm-biodivesity-toolkit': {
+                name: 'Yelland Cross Farm Biodiversity Toolkit',
+                description: 'Yelland Cross Farm Biodiversity Toolkit'
+            },
             'abundant-life-3': {
                 name: 'Abundant Life 3',
                 description: 'Abundant Life biodiversity project 3'
@@ -328,7 +332,7 @@
         mapDataAttributes(attrs) {
             // Only map the essential data attributes
             if (attrs.project !== undefined) {
-                this.settings.projectId = attrs.project;
+                this.settings.projectId = String(attrs.project).trim();
             }
 
             if (attrs.theme !== undefined) {
